@@ -47,10 +47,13 @@
 8.  ...and so on.
 
 
-TODO: Start with1.  **Defining the Room Templates:** Let’s start by listing out a few room templates 
-we want to include (e.g., Corridor, Chamber, Trap Room).
-2.  **Basic Player Stats:**  Setting up the player's health and attack.
-3.  **A Simple Combat Function:**  A rudimentary way to simulate combat (attack roll 
+TODO: Start with
+
+1. **Interface**
+2. **Basic Player Stats:**  Setting up the player's health and attack.
+3. **Defining the Room Templates:** Let’s start by listing out a few room templates 
+we want to include (e.g., Corridor, Chamber, Trap Room). 
+4. **A Simple Combat Function:**  A rudimentary way to simulate combat (attack roll 
 vs. defense roll).
 
 
