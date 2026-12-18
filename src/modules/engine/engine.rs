@@ -1,6 +1,4 @@
-pub mod engine;
-
-mod engine {
+pub mod engine {
     struct CliInterface {
     }
     

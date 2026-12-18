@@ -1,4 +1,4 @@
 /target
 .idea/
 Cargo.lock
-src/world/secrets/
+src/modules/world/secrets/
