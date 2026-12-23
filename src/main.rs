@@ -1,15 +1,15 @@
-use engine;
+mod engine;
 
 fn main() {
     //println!("Hello, world!");
     let introduction = "Hello, welcome to the dungeon crawler. I hope you are ready for some excitement!";
     println!("{}", introduction);
 
-    let engine_instance = engine::CliInterface::new();
+//    let engine_instance = engine::Engine::new();
 
     loop {
 
-        engine_instance.nextLine();
+//        engine_instance.nextLine();
 
     }
 }
