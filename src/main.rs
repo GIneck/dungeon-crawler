@@ -1,4 +1,7 @@
 mod engine;
+mod room;
+mod character;
+mod item;
 
 fn main() {
     //println!("Hello, world!");

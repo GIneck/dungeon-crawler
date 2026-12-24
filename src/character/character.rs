@@ -1,11 +1,13 @@
 mod character {
-    
-    struct character {
+    use crate::item::item;
+
+    struct Character {
 
     level: i32,
     health: i32,
 
-    inventory: Vec<Item>,
+    inventory: Vec<item::Item>,
     }
+
 }
 

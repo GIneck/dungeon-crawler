@@ -1,5 +1,3 @@
-pub mod room;
-
     struct Location { //Skeleton assuming that a room exists in 3 dimensions.
         lat: i32,
         long: i32,
